@@ -4,6 +4,12 @@
   "newProjectRoot": "projects",
   "projects": {
     "ng-localize": {
+      "i18n": {
+        "sourceLocale": "en-US",
+        "locales": {
+          "ru": "src/locale/messages.ru.xlf"
+        }
+      },
       "projectType": "application",
       "schematics": {
         "@schematics/angular:component": {
@@ -17,6 +23,7 @@
         "build": {
           "builder": "@angular-devkit/build-angular:application",
           "options": {
+            "localize": true,
             "outputPath": "dist/ng-localize",
             "index": "src/index.html",
             "browser": "src/main.ts",
@@ -44,7 +51,11 @@
             }
           },
           "configurations": {
+            "ru": {
+              "localize": ["ru"]
+            },
             "production": {
+              "localize": true,
               "budgets": [
                 {
                   "type": "initial",
@@ -70,6 +81,9 @@
         "serve": {
           "builder": "@angular-devkit/build-angular:dev-server",
           "configurations": {
+            "ru": {
+              "buildTarget": "ng-localize:build:development,ru"
+            },
             "production": {
               "buildTarget": "ng-localize:build:production"
             },
