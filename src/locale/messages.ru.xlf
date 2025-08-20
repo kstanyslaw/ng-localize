@@ -37,7 +37,7 @@
       </trans-unit>
       <trans-unit approved="yes" datatype="html" id="4606963464835766483">
         <source>Updated <x equiv-text="{minutes, plural, =0 {just now} =1 {one minute ago} other {{{ minutes }} minutes ago}}" id="ICU" xid="1887283401472369100"/></source>
-        <target phase-name="approval-1" state="signed-off">Обновлено</target>
+        <target phase-name="approval-1" state="signed-off">Обновлено <x equiv-text="{minutes, plural, =0 {just now} =1 {one minute ago} other {{{ minutes }} minutes ago}}" id="ICU" xid="1887283401472369100"/></target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/main-content/main-content.component.html</context>
           <context context-type="linenumber">10,12</context>
@@ -45,7 +45,7 @@
       </trans-unit>
       <trans-unit approved="yes" datatype="html" id="2002272803511843863">
         <source>{VAR_PLURAL, plural, =0 {just now} =1 {one minute ago} other {<x id="INTERPOLATION"/> minutes ago}}</source>
-        <target phase-name="approval-1" state="signed-off">{VAR_PLURAL, plural, =0 {только что} =1 {минуту назад} other {<x id="INTERPOLATION"/> минут назад}}</target>
+        <target phase-name="approval-1" state="signed-off">{VAR_PLURAL, plural, =0 {только что} =1 {минуту назад} =2 {<x id="INTERPOLATION"/> минуты назад} =3 {<x id="INTERPOLATION"/> минуты назад} =4 {<x id="INTERPOLATION"/> минуты назад} other {<x id="INTERPOLATION"/> минут назад}}</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/main-content/main-content.component.html</context>
           <context context-type="linenumber">10,11</context>
@@ -53,7 +53,7 @@
       </trans-unit>
       <trans-unit approved="yes" datatype="html" id="3560311772637911677">
         <source>The author is <x equiv-text="{gender, select, male {male} female {female} other {other}}" id="ICU" xid="7670372064920373295"/></source>
-        <target phase-name="approval-1" state="signed-off">Автор</target>
+        <target phase-name="approval-1" state="signed-off">Автор <x equiv-text="{gender, select, male {male} female {female} other {other}}" id="ICU" xid="7670372064920373295"/></target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/main-content/main-content.component.html</context>
           <context context-type="linenumber">16,18</context>
@@ -69,7 +69,7 @@
       </trans-unit>
       <trans-unit approved="yes" datatype="html" id="3967965900462880190">
         <source>Updated: <x equiv-text="{minutes, plural,   =0 {just now}   =1 {one minute ago}   other {{{ minutes }} minutes ago by {gender, select, male {male} female {female} other {other}}}}" id="ICU" xid="6988904457887003660"/></source>
-        <target phase-name="approval-1" state="signed-off">Обновлено:</target>
+        <target phase-name="approval-1" state="signed-off">Обновлено: <x equiv-text="{minutes, plural,   =0 {just now}   =1 {one minute ago}   other {{{ minutes }} minutes ago by {gender, select, male {male} female {female} other {other}}}}" id="ICU" xid="6988904457887003660"/></target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/main-content/main-content.component.html</context>
           <context context-type="linenumber">18,24</context>
@@ -77,7 +77,7 @@
       </trans-unit>
       <trans-unit approved="yes" datatype="html" id="2508975984005233379">
         <source>{VAR_PLURAL, plural, =0 {just now} =1 {one minute ago} other {<x id="INTERPOLATION"/> minutes ago by {VAR_SELECT, select, male {male} female {female} other {other}}}}</source>
-        <target phase-name="approval-1" state="signed-off">{VAR_PLURAL, plural, =0 {только что} =1 {минуту назад} other {<x id="INTERPOLATION"/> минут назад {VAR_SELECT, select, male {мужчиной} female {женщиной} other {представителем другого пола}}}}</target>
+        <target phase-name="approval-1" state="signed-off">{VAR_PLURAL, plural, =0 {только что} =1 {минуту назад} =2 {<x id="INTERPOLATION"/> минуты назад} =3 {<x id="INTERPOLATION"/> минуты назад} =4 {<x id="INTERPOLATION"/> минуты назад} other {<x id="INTERPOLATION"/> минут назад {VAR_SELECT, select, male {мужчиной} female {женщиной} other {представителем другого пола}}}}</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/main-content/main-content.component.html</context>
           <context context-type="linenumber">18,23</context>
